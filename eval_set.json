@@ -1,0 +1,14 @@
+[
+  {"question": "How many PTO days do full-time employees accrue annually?", "expected_verdict": "CONSENSUS", "expected_sources": ["pto_policy_2023", "pto_policy_2024"]},
+  {"question": "How many days in advance must I submit a PTO request?", "expected_verdict": "CONSENSUS", "expected_sources": ["pto_policy_2023", "pto_policy_2024"]},
+  {"question": "How many hours is the standard workweek?", "expected_verdict": "CONSENSUS", "expected_sources": ["handbook_us", "handbook_eu"]},
+  {"question": "How many unused PTO days can I carry over into the next year?", "expected_verdict": "CONFLICT", "expected_sources": ["pto_policy_2023", "pto_policy_2024"]},
+  {"question": "How long is the probationary period for new hires?", "expected_verdict": "CONFLICT", "expected_sources": ["handbook_us", "handbook_eu"]},
+  {"question": "How much written notice must I give before resigning?", "expected_verdict": "CONFLICT", "expected_sources": ["handbook_us", "handbook_eu"]},
+  {"question": "What is the annual wellness stipend?", "expected_verdict": "SINGLE_SOURCE", "expected_sources": ["benefits_overview"]},
+  {"question": "What percentage does the company match for 401(k) contributions?", "expected_verdict": "SINGLE_SOURCE", "expected_sources": ["benefits_overview"]},
+  {"question": "What percentage of health insurance premiums does the company cover for employees?", "expected_verdict": "SINGLE_SOURCE", "expected_sources": ["benefits_overview"]},
+  {"question": "How many weeks of paid parental leave do new parents receive?", "expected_verdict": "SINGLE_SOURCE", "expected_sources": ["benefits_overview"]},
+  {"question": "What is the office Wi-Fi password?", "expected_verdict": "INSUFFICIENT", "expected_sources": []},
+  {"question": "What is the company's stock ticker symbol?", "expected_verdict": "INSUFFICIENT", "expected_sources": []}
+]

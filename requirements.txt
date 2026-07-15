@@ -1,0 +1,5 @@
+# Offline mode (lexical retriever + cross-document conflict detection +
+# evaluation) needs NOTHING beyond the Python 3.10+ standard library.
+
+# Only needed for --mode llm (semantic embeddings):
+openai>=1.0
